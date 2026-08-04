@@ -6,4 +6,4 @@ export { default as DashboardWatchlist } from "../dashboard/DashboardWatchlist";
 export { default as DashboardAISignal } from "../dashboard/DashboardAISignal";
 export { default as DashboardMarketInfo } from "../dashboard/DashboardMarketInfo";
 export { default as DashboardNews } from "../dashboard/DashboardNews";
-export { default as DashboardFloatingCard } from "./DashboardFloatingCard";
+export { default as DashboardFloatingCards } from "../dashboard/DashboardFloatingCards";
