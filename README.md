@@ -41,11 +41,10 @@ The goal of TEKA is to combine market data, visualization tools, and AI analysis
 
 
 <p align="center">
-  <img src="logo.png" width="200" alt="TEKA Logo"/>
+  <img src="public/logo.png" width="200" alt="TEKA Logo"/>
 </p>
 
 <h1 align="center">TEKA Crypto AI</h1>
-
 
 
 ---
