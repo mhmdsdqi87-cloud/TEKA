@@ -38,9 +38,16 @@ The goal of TEKA is to combine market data, visualization tools, and AI analysis
 
 ---
 
-## 📸 Screenshots
+<p align="center">
+  <img src="assets/logo.png" width="200" alt="TEKA Logo"/>
+</p>
 
-(Add your website screenshots here)
+<h1 align="center">TEKA Crypto AI</h1>
+
+<p align="center">
+  AI-powered cryptocurrency analysis platform
+</p>
+
 
 ---
 
@@ -53,17 +60,25 @@ The goal of TEKA is to combine market data, visualization tools, and AI analysis
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 About The Developer
 
-**Mohammad Sadeghi**
+**Mohammad Sadeghi** is a young developer and technology enthusiast from Iran, passionate about Artificial Intelligence, Web Development, and Software Engineering.
 
-Independent Developer & Creator of TEKA Crypto AI
+He is currently focused on building real-world projects, improving his programming skills, and exploring the intersection of AI and modern technologies.
 
-- Building projects in AI, Web Development, and Technology
-- Interested in Computer Science and Software Engineering
+Through TEKA Crypto AI, he aims to create practical solutions while gaining experience in full-stack development, product design, and artificial intelligence applications.
+
+### Interests
+
+- 🤖 Artificial Intelligence
+- 💻 Software Development
+- 🌐 Web Technologies
+- 📊 Data & Financial Technology
+- 🚀 Building innovative projects
 
 ---
 
+**Created and developed by Mohammad Sadeghi**
 ## 📌 Future Plans
 
 - Real-time crypto market data integration
