@@ -38,15 +38,14 @@ The goal of TEKA is to combine market data, visualization tools, and AI analysis
 
 ---
 
+
+
 <p align="center">
-  <img src="assets/logo.png" width="200" alt="TEKA Logo"/>
+  <img src="logo.png" width="200" alt="TEKA Logo"/>
 </p>
 
 <h1 align="center">TEKA Crypto AI</h1>
 
-<p align="center">
-  AI-powered cryptocurrency analysis platform
-</p>
 
 
 ---
