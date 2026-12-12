@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="80" viewBox="0 0 1400 80" role="img" aria-label="TEKA technology domains marquee">
+  <defs>
+    <clipPath id="mclip"><rect x="2" y="2" width="1396" height="76" rx="9"/></clipPath>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#0A0A0A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#0A0A0A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,'Courier New',monospace;font-size:13px;letter-spacing:3px}
+    .track{animation:mq 34s linear infinite}
+    @keyframes mq{to{transform:translateX(-2506px)}}
+    @media (prefers-reduced-motion: reduce){.track{animation:none}}
+  </style>
+  <rect x="0.5" y="0.5" width="1399" height="79" rx="10" fill="#0A0A0A" stroke="#D4AF37" stroke-opacity="0.3"/>
+  <g clip-path="url(#mclip)">
+    <g class="track">
+      <g id="mq">
+        <text x="30" y="48"><tspan fill="#D4AF37">ARTIFICIAL INTELLIGENCE</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#999999">SOFTWARE ENGINEERING</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#D4AF37">WEB TECHNOLOGIES</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#999999">DEVELOPER TOOLS</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#D4AF37">OPEN SOURCE</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#999999">DIGITAL INFRASTRUCTURE</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#D4AF37">TYPESCRIPT</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#999999">NEXT.JS</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#D4AF37">PYTHON</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#999999">PWA-FIRST</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#D4AF37">RTL ENGINEERING</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#999999">HONEST METRICS</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#D4AF37">TEKA CLOUD</tspan><tspan fill="#6B5B1E">  ·  </tspan><tspan fill="#999999">MIT LICENSED</tspan><tspan fill="#6B5B1E">  ·  </tspan></text>
+      </g>
+      <use href="#mq" xlink:href="#mq" x="2506"/>
+      <use href="#mq" xlink:href="#mq" x="5012"/>
+    </g>
+  </g>
+  <rect x="2" y="2" width="130" height="76" fill="url(#fadeL)"/>
+  <rect x="1268" y="2" width="130" height="76" fill="url(#fadeR)"/>
+</svg>
