@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="TEKA domain orbit: six areas of work around the TEKA core.">
+  <defs>
+    <linearGradient id="oBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:Orbitron,'Space Grotesk','Segoe UI',Arial,sans-serif}
+    .m{font-family:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,'Courier New',monospace}
+    .flow{stroke-dasharray:2 7;animation:fl 1.6s linear infinite}
+    @keyframes fl{to{stroke-dashoffset:-9}}
+    .halo{animation:hl 3.2s ease-in-out infinite}
+    @keyframes hl{0%,100%{opacity:0.28}50%{opacity:0.08}}
+    @media (prefers-reduced-motion: reduce){.flow,.halo{animation:none}}
+  </style>
+  <rect x="0.5" y="0.5" width="999" height="559" rx="16" fill="#0A0A0A" stroke="#D4AF37" stroke-opacity="0.3"/>
+  <path d="M24 46 V24 H46" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <path d="M954 24 H976 V46" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <path d="M976 514 V536 H954" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <path d="M46 536 H24 V514" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+  <text class="m" x="500" y="44" text-anchor="middle" font-size="12" letter-spacing="5" fill="#D4AF37">DOMAIN ORBIT — SIX AREAS OF WORK</text>
+  <line x1="60" y1="58" x2="940" y2="58" stroke="url(#oBar)" stroke-width="1"/>
+  <line x1="500" y1="290" x2="500" y2="102" stroke="#D4AF37" stroke-opacity="0.22"/>
+  <line x1="500" y1="290" x2="230" y2="175" stroke="#D4AF37" stroke-opacity="0.22" class="flow"/>
+  <line x1="500" y1="290" x2="770" y2="175" stroke="#D4AF37" stroke-opacity="0.22" class="flow"/>
+  <line x1="500" y1="290" x2="230" y2="405" stroke="#D4AF37" stroke-opacity="0.22" class="flow"/>
+  <line x1="500" y1="290" x2="770" y2="405" stroke="#D4AF37" stroke-opacity="0.22" class="flow"/>
+  <line x1="500" y1="290" x2="500" y2="490" stroke="#D4AF37" stroke-opacity="0.22" class="flow"/>
+  <ellipse cx="500" cy="290" rx="330" ry="200" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-dasharray="6 7">
+    <animateTransform attributeName="transform" type="rotate" from="0 500 290" to="360 500 290" dur="90s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="500" cy="290" rx="185" ry="112" fill="none" stroke="#D4AF37" stroke-opacity="0.22" stroke-dasharray="3 6">
+    <animateTransform attributeName="transform" type="rotate" from="360 500 290" to="0 500 290" dur="70s" repeatCount="indefinite"/>
+  </ellipse>
+  <path d="M554 290 L527 243 L473 243 L446 290 L473 337 L527 337 Z" fill="#111111" stroke="#D4AF37" stroke-width="1.6"/>
+  <path d="M536 290 L518 259 L482 259 L464 290 L482 321 L518 321 Z" fill="none" stroke="#D4AF37" stroke-opacity="0.4"/>
+  <text x="500" y="288" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="8" fill="#D4AF37">TEKA</text>
+  <text class="m" x="500" y="310" text-anchor="middle" font-size="9" letter-spacing="3" fill="#999999">CORE</text>
+  <circle class="halo" cx="500" cy="102" r="11" fill="#D4AF37"/>
+  <circle cx="500" cy="102" r="5" fill="#F2D675"/>
+  <text x="500" y="66" text-anchor="middle" font-size="13" fill="#F5F5F5">DIGITAL INFRASTRUCTURE</text>
+  <text class="m" x="500" y="82" text-anchor="middle" font-size="10" fill="#999999">TEKA CLOUD · TESTNET LABS</text>
+  <circle class="halo" cx="230" cy="175" r="11" fill="#D4AF37"/>
+  <circle cx="230" cy="175" r="5" fill="#F2D675"/>
+  <text x="230" y="201" text-anchor="middle" font-size="13" fill="#F5F5F5">ARTIFICIAL INTELLIGENCE</text>
+  <text class="m" x="230" y="217" text-anchor="middle" font-size="10" fill="#999999">GLM VISION PIPELINES · AI TUTOR</text>
+  <circle class="halo" cx="770" cy="175" r="11" fill="#D4AF37"/>
+  <circle cx="770" cy="175" r="5" fill="#F2D675"/>
+  <text x="770" y="201" text-anchor="middle" font-size="13" fill="#F5F5F5">WEB TECHNOLOGIES</text>
+  <text class="m" x="770" y="217" text-anchor="middle" font-size="10" fill="#999999">NEXT.JS · PWA · RTL-FIRST UI</text>
+  <circle class="halo" cx="230" cy="405" r="11" fill="#D4AF37"/>
+  <circle cx="230" cy="405" r="5" fill="#F2D675"/>
+  <text x="230" y="431" text-anchor="middle" font-size="13" fill="#F5F5F5">SOFTWARE ENGINEERING</text>
+  <text class="m" x="230" y="447" text-anchor="middle" font-size="10" fill="#999999">CLIS · TEST SUITES · CI</text>
+  <circle class="halo" cx="770" cy="405" r="11" fill="#D4AF37"/>
+  <circle cx="770" cy="405" r="5" fill="#F2D675"/>
+  <text x="770" y="431" text-anchor="middle" font-size="13" fill="#F5F5F5">DEVELOPER TOOLS</text>
+  <text class="m" x="770" y="447" text-anchor="middle" font-size="10" fill="#999999">AGENT SKILLS · LINTERS · ACTIONS</text>
+  <circle class="halo" cx="500" cy="490" r="11" fill="#D4AF37"/>
+  <circle cx="500" cy="490" r="5" fill="#F2D675"/>
+  <text x="500" y="516" text-anchor="middle" font-size="13" fill="#F5F5F5">OPEN SOURCE</text>
+  <text class="m" x="500" y="532" text-anchor="middle" font-size="10" fill="#999999">MIT-LICENSED · COMMUNITY FIRST</text>
+  <text class="m" x="500" y="552" text-anchor="middle" font-size="9" letter-spacing="2" fill="#777777">SIMPLIFIED MAP — DERIVED FROM PUBLIC REPOSITORIES ONLY</text>
+</svg>
