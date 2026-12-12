@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="RAAST card: RTL engineering for AI coding agents — skills, CLI, benchmark, GitHub Action.">
+  <defs>
+    <linearGradient id="c3a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2D675"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:Orbitron,'Space Grotesk','Segoe UI',Arial,sans-serif}
+    .m{font-family:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,'Courier New',monospace}
+    .c3dot{animation:c3dp 2.4s ease-in-out infinite}
+    @keyframes c3dp{0%,100%{opacity:1}50%{opacity:0.3}}
+    .c3arrow{animation:c3ar 3.4s ease-in-out infinite}
+    @keyframes c3ar{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+    @media (prefers-reduced-motion: reduce){.c3dot,.c3arrow{animation:none}}
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="18" fill="#0B0B0B" stroke="#D4AF37" stroke-opacity="0.4"/>
+  <rect x="0" y="18" width="5" height="344" fill="url(#c3a)"/>
+  <path d="M26 40 V26 H40" stroke="#D4AF37" stroke-opacity="0.8" stroke-width="2" fill="none"/>
+  <path d="M1160 26 H1174 V40" stroke="#D4AF37" stroke-opacity="0.8" stroke-width="2" fill="none"/>
+  <text class="m" x="36" y="48" font-size="13" letter-spacing="4" fill="#D4AF37">SYS.03</text>
+  <circle class="c3dot" cx="1050" cy="44" r="4" fill="#F2D675"/>
+  <text class="m" x="1062" y="48" font-size="12" letter-spacing="2" fill="#F2D675">v0.4.3</text>
+  <text x="36" y="102" font-size="38" font-weight="700" letter-spacing="2" fill="#F5F5F5">RAAST</text>
+  <text class="m" x="36" y="130" font-size="12" letter-spacing="2" fill="#999999">RTL ENGINEERING FOR AI CODING AGENTS — FA · AR · HE · ES</text>
+  <text x="36" y="166" font-size="15" fill="#BDBDBD">Six agent skills, a 17-rule doctor CLI, a 24-case benchmark, a runtime inspector</text>
+  <text x="36" y="188" font-size="15" fill="#BDBDBD">and a GitHub Action — so Persian, Arabic and Hebrew interfaces ship right.</text>
+  <g font-size="11" class="m" letter-spacing="1">
+    <rect x="36" y="212" width="111" height="30" rx="15" fill="#111111" stroke="#D4AF37" stroke-opacity="0.45"/><text x="91" y="231" text-anchor="middle" fill="#D4AF37">PYTHON 3.11</text>
+    <rect x="157" y="212" width="103" height="30" rx="15" fill="#111111" stroke="#D4AF37" stroke-opacity="0.45"/><text x="208" y="231" text-anchor="middle" fill="#D4AF37">DOCTOR CLI</text>
+    <rect x="270" y="212" width="87" height="30" rx="15" fill="#111111" stroke="#D4AF37" stroke-opacity="0.45"/><text x="313" y="231" text-anchor="middle" fill="#D4AF37">6 SKILLS</text>
+    <rect x="367" y="212" width="87" height="30" rx="15" fill="#111111" stroke="#D4AF37" stroke-opacity="0.45"/><text x="410" y="231" text-anchor="middle" fill="#D4AF37">17 RULES</text>
+    <rect x="464" y="212" width="95" height="30" rx="15" fill="#111111" stroke="#D4AF37" stroke-opacity="0.45"/><text x="511" y="231" text-anchor="middle" fill="#D4AF37">GH ACTION</text>
+    <rect x="569" y="212" width="103" height="30" rx="15" fill="#111111" stroke="#D4AF37" stroke-opacity="0.45"/><text x="620" y="231" text-anchor="middle" fill="#D4AF37">PLAYWRIGHT</text>
+  </g>
+  <text class="m" x="36" y="292" font-size="12" letter-spacing="1" fill="#999999">STATUS <tspan fill="#F2D675">v0.4.3 — 348 TESTS PASSING · MIT LICENSE</tspan></text>
+  <text class="m" x="36" y="318" font-size="12" letter-spacing="1" fill="#999999">REPO <tspan fill="#D4AF37">GITHUB.COM/TEKAWEB/TEKA_RAAST</tspan></text>
+  <text class="m" x="36" y="344" font-size="12" letter-spacing="1" fill="#999999">TRY <tspan fill="#D4AF37">TEKAWEB.GITHUB.IO/TEKA_RAAST — ZERO-INSTALL PLAYGROUND</tspan></text>
+  <g stroke="#D4AF37" stroke-opacity="0.55" stroke-width="2.5" fill="none">
+    <line x1="952" y1="220" x2="1128" y2="220"/>
+    <path d="M1128 220 L1108 210 M1128 220 L1108 230"/>
+  </g>
+  <g class="c3arrow" stroke="#F2D675" stroke-opacity="0.55" stroke-width="2.5" fill="none">
+    <line x1="1128" y1="252" x2="952" y2="252"/>
+    <path d="M952 252 L972 242 M952 252 L972 262"/>
+  </g>
+  <line x1="1040" y1="176" x2="1040" y2="296" stroke="#D4AF37" stroke-opacity="0.3" stroke-dasharray="5 6"/>
+  <text class="m" x="1040" y="166" text-anchor="middle" font-size="10" letter-spacing="3" fill="#999999">BIDI</text>
+  <line x1="36" y1="360" x2="1164" y2="360" stroke="#D4AF37" stroke-opacity="0.25"/>
+  <text class="m" x="36" y="371" font-size="9" letter-spacing="2" fill="#777777">SYS.03 / 05</text>
+  <text class="m" x="1164" y="371" text-anchor="end" font-size="9" letter-spacing="2" fill="#777777">TEKA · MADE FOR TECHNOLOGY</text>
+</svg>
